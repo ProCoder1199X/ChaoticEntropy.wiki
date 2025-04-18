@@ -26,11 +26,17 @@ to create **entropy** that rivals physical randomness — without needing radioa
 | 🔗 **Deterministic Yet Complex** | Final output is reproducible but nearly impossible to reverse |
 | 💬 **SHA-512 Hashing** | Converts complex entropy into fixed-length 64-character hash |
 ---
+
+
 ### Note that DEG and DEG-C versions don't support 22-digit input.
 
 ---
 
-## 🧪 Versions Overview + Comparison
+
+
+
+
+# 🧪 Versions Overview + Comparison
 
 | Version      | Language   | Interface | Internet Required | Input Type(s)           | Real-World Data     | Non-linear Math | Output Type           | Use Case                            |
 |--------------|------------|-----------|-------------------|--------------------------|---------------------|------------------|------------------------|--------------------------------------|
