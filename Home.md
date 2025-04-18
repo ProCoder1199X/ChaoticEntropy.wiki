@@ -28,9 +28,8 @@ to create **entropy** that rivals physical randomness — without needing radioa
 ---
 
 
-### Note that DEG and DEG-C versions don't support 22-digit input.
+ **Note that DEG and DEG-C versions don't support 22-digit input.**
 
----
 
 
 
@@ -50,7 +49,7 @@ to create **entropy** that rivals physical randomness — without needing radioa
 
 ---
 
-## 📐 Example Entropy Process (CEG-v2)
+# 📐 Example Entropy Process (CEG-v2)
 
 ```text
 User Seed: 1287632147819823445612 (22 digits)
@@ -63,8 +62,8 @@ User Seed: 1287632147819823445612 (22 digits)
 ```
 
 
-## 🧠 Why It's Different (and Better)
-Traditional PRNGs:
+# 🧠 Why It's Different (and Better)
+### Traditional PRNGs:
 
 - Fully deterministic
 
@@ -82,7 +81,7 @@ Traditional PRNGs:
 
 - Even quantum computers can't easily trace it back!
 
-## 🔮 Future Scope
+# 🔮 Future Scope
 - 🌡️ Real-time temperature APIs
 
 - 👥 Multi-user entropy mixing
@@ -93,12 +92,12 @@ Traditional PRNGs:
 
 - 🧰 Python package (pip install chaoticentropy) for integration into apps
 
-## 👑 Creator
+# 👑 Creator
 Dheeraj Kumar
 
 - 👨‍💻 Programmer
 
-## 🛠 Want to Contribute?
+# 🛠 Want to Contribute?
 You can:
 
 - Suggest ideas for CEGv3
